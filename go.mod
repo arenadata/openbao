@@ -37,7 +37,7 @@ require (
 	github.com/evanphx/json-patch/v5 v5.6.0
 	github.com/fatih/color v1.18.0
 	github.com/go-errors/errors v1.5.1
-	github.com/go-jose/go-jose/v4 v4.1.4
+	github.com/go-jose/go-jose/v4 v4.1.6
 	github.com/go-krb5/krb5 v0.1.0
 	github.com/go-krb5/x v0.3.3
 	github.com/go-ldap/ldap/v3 v3.4.12
